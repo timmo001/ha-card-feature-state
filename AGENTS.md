@@ -22,4 +22,4 @@ A Home Assistant tile card feature (`custom:hui-state-card-feature`) that render
 
 - Pull requests and pushes to `main` run the Lint, Build and HACS Validate workflows from `timmo001/workflows`.
 - Publishing a GitHub release runs the shared release workflow, which attaches the built card with provenance.
-- Work on the current branch. Commit and push only when asked.
+- Work on the current branch.
