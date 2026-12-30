@@ -1,6 +1,6 @@
 # State Card Feature
 
-A Home Assistant tile card feature (`custom:hui-state-card-feature`) that renders an entity's state with `state-display`. It's a Lit and TypeScript component in `src/card/ha-card-feature-state.ts`, built with rolldown into `dist/ha-card-feature-state.js` and distributed through HACS.
+A Home Assistant tile card feature (`custom:hui-state-card-feature`) that renders an entity's state with `state-display`. It's a Lit and TypeScript component in `src/card/ha-card-feature-state.ts`, built with rolldown into `dist/ha-card-feature-state.js` and distributed through the Marketplace.
 
 ## Stack
 
@@ -20,6 +20,6 @@ A Home Assistant tile card feature (`custom:hui-state-card-feature`) that render
 
 ## Rollout
 
-- Pull requests and pushes to `main` run the Lint, Build and HACS Validate workflows from `timmo001/workflows`.
+- Pull requests and pushes to `main` run the Lint, Build and Marketplace Validate workflows from `timmo001/workflows`.
 - Publishing a GitHub release runs the shared release workflow, which attaches the built card with provenance.
 - Work on the current branch.
