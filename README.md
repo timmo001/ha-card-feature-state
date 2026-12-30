@@ -37,6 +37,7 @@ pnpm publish-to-local
 ```
 
 This builds and syncs `dist/ha-card-feature-state.js` to `/config/www/community/ha-card-feature-state/` on the remote.
+
 <!-- ha-marketplace:exclude-end -->
 
 ## Usage
