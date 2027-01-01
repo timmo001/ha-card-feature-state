@@ -219,6 +219,12 @@ class HuiStateCardFeatureEditor
             .active=${mode}
             @value-changed=${this._fontSizeModeChanged}
           ></ha-button-toggle-group>
+          <!-- Loads ha-button-toggle-group, which the tile editor doesn't -->
+          <ha-selector
+            hidden
+            .hass=${this.hass}
+            .selector=${{ button_toggle: { options: [] } }}
+          ></ha-selector>
         </div>
         ${
           mode === "preset"
