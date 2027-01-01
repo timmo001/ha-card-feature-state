@@ -1,6 +1,7 @@
 {
   "name": "ha-card-feature-state",
   "version": "0.0.1",
+  "private": true,
   "type": "module",
   "description": "Home Assistant state custom card feature",
   "main": "src/card/ha-card-feature-state.js",
