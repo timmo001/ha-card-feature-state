@@ -29,7 +29,7 @@
   },
   "devDependencies": {
     "@oxlint/plugins": "1.100.0",
-    "@timmo001/oxlint-rules": "0.7.1",
+    "@timmo001/oxlint-rules": "0.7.2",
     "oxlint": "1.100.0",
     "oxlint-tsgolint": "7.1.2000",
     "prettier": "3.10.3",
